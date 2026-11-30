@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Clientes FGGC</title>
+    </head>
+    <body>
+        <header>
+            <div>
+                {% if user.is_authenticated %}
+                <a href="{% url 'logout' %}">Cerrar sesión</a>
+                {% else %}
+                <a href="{% url 'login' %}">Iniciar sesión</a>
+                {% endif %}
+            </div>
+        </header>
+        <div class="container">
+            <h1>Lista de clientes</h1>
+            <form method="get">
+                <input type="text" name="q" placeholder="Buscar clientes">
+                <button type="submit">Buscar</button>
+            </form>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellidos</th>
+                        <th>Fecha de nac.</th>
+                        {% if user.is_authenticated %}
+                        <th colspan="2">Opciones</th>
+                        {% endif %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for cliente in clientes %}
+                    <tr>
+                        <td>{{ cliente.nombre }}</td>
+                        <td>{{ cliente.apellidos }}</td>
+                        <td>{{ cliente.fecha_nac }}</td>
+                        <td><a href="{% url 'delete_cliente' cliente.pk %}">Eliminar</a></td>
+                        <td><a href="{% url 'update_cliente' cliente.pk %}">Editar</a></td>
+                        
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+            {% if user.is_authenticated %}
+            <a href="{% url 'create_cliente' %}">Agregar cliente</a>
+            {% endif %}
+            <a href="{% url 'generar_pdf_cliente' %}?q={{ request.GET.q }}">Generar PDF</a>
+        </div>
+    </body>
+</html>

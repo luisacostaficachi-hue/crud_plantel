@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Clientes FGGC</title>
+    </head>
+    <body>
+        <div class="container">
+            <h2>¿Estás seguro de que quieres eliminar este cliente?
+            {{ cliente.nombre }} {{ cliente.apellidos }}
+        </h2>
+            <form method="Post">
+                {% csrf_token %}
+                <button type="submit">Confirmar</button>
+            </form>
+        </div>
+    </body>
+</html>

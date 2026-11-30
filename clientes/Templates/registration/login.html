@@ -1,0 +1,7 @@
+<h2> Iniciar sesion </h2>
+<form method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">Iniciar sesion</button>
+</form>
+<a href="{% url 'cliente_list' %}">Ir al inicio</a>
