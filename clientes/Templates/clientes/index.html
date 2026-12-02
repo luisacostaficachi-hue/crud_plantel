@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunners: Club Deportivo</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Gunners</a>
+        <div class="menu">
+            <a href="#home">Inicio</a>
+            <a href="#about">Acerca de</a>
+            <a href="#gallery">Plantel</a>
+            <a href="#contacto" class="contacto">Para más información</a>
+        </div>
+        <div class="menu2">
+            <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+            <a href="#"><i class='bx bxl-facebook-square'></i></a>
+            <button class="bx bx-menu" id="menu-icon" type="button"
+                    aria-label="Abrir menú" aria-expanded="false"></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text" data-aos="fade-up">
+                <h5 id="typed">Encuentra</h5>
+                <h1>tu próximo equipo</h1>
+                <p>Descubre la historia del club <br> Conoce la historia de los campeones</p>
+                <a href="#" class="btn" id="btn-explorar">Explorar</a>
+            </div>
+        </section>
+
+        <section class="Columnas" id="gallery">
+            <div class="col-content">
+                <div class="row" data-aos="zoom-in-up">
+                    <div class="row-img">
+                        <img src="img/plantilla.png" alt="Jugadores más buscados">
+                    </div>
+                    <h4>Jugadores más buscados</h4>
+                </div>
+                <div class="row" data-aos="zoom-in-left">
+                    <div class="row-img">
+                        <img src="img/Henry.png" alt="Noches mágicas">
+                    </div>
+                    <h4>Noches mágicas</h4>
+                </div>
+                <div class="row" data-aos="zoom-in-down">
+                    <div class="row-img">
+                        <img src="img/EmiratesStadium.jpg" alt="Estadio Gunners">
+                    </div>
+                    <h4>Emirates Stadium</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="aviso" id="about">
+            <div class="aviso-img">
+                <img src="img/Cuerpo.png" alt="Cuerpo técnico">
+            </div>
+            <div class="aviso-text">
+                <h5>Mejores en táctica</h5>
+                <h2>Entrena con los mejores</h2>
+                <p>Fuerzas básicas</p>
+                <a href="#" class="btn" id="btn-torneos">Torneos menores</a>
+            </div>
+        </section>
+
+        <section class="seccion-contacto" id="contacto">
+            <h2>Contacto</h2>
+            <form id="form-contacto" novalidate>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre">
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" placeholder="tucorreo@ejemplo.com">
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+                <p id="estado-form"></p>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+
+        <section>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="categoria-receta">
+                            <img class="cat-receta-imagen" src="img/Henry.png" alt="Historia del club">
+                            <div class="categoria-receta-content">
+                                <h3>Historia del club</h3>
+                                <p>Conoce los títulos, los ídolos y los momentos que hicieron grande a Gunners.</p>
+                                <a href="#" class="categoria-receta-link">Ver historia</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="categoria-receta">
+                            <img class="cat-receta-imagen" src="img/plantilla.png" alt="Plantel actual">
+                            <div class="categoria-receta-content">
+                                <h3>Plantel actual</h3>
+                                <p>Descubre a los jugadores que defienden los colores del club.</p>
+                                <a href="#" class="categoria-receta-link">Ver plantel</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="categoria-receta">
+                            <img class="cat-receta-imagen" src="img/Cuerpo.png" alt="Fuerzas básicas">
+                            <div class="categoria-receta-content">
+                                <h3>Fuerzas básicas</h3>
+                                <p>Los talentos del mañana se forman aquí, en los torneos menores.</p>
+                                <a href="#" class="categoria-receta-link">Explorar más</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-scrollbar"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="JS/script.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>
