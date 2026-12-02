@@ -17,7 +17,7 @@ ALLOWED_HOSTS = [
     '127.0.0.1',
 ]
 
-<<<<<<< HEAD
+
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
@@ -25,12 +25,11 @@ ALLOWED_HOSTS = ['*']
 
 
 # Application definition
-=======
+
 # Render añade automáticamente el hostname externo a esta variable de entorno
 RENDER_EXTERNAL_HOSTNAME = os.environ.get('RENDER_EXTERNAL_HOSTNAME')
 if RENDER_EXTERNAL_HOSTNAME:
     ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
->>>>>>> 542c4af6cd0316b0300a4d1c7eebd92e85678b05
 
 INSTALLED_APPS = [
     'django.contrib.admin',
