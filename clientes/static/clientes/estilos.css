@@ -1,0 +1,385 @@
+*{
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'indie';
+    src: url(fonts/IndieFlower-Regular.ttf);
+    font-style: normal;
+    font-weight: bold;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    background:transparent;
+    padding: 30px 15px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.50s ease all;
+}
+
+header.sticky {
+    padding: 8px 15%;
+    backdrop-filter: blur(35px);
+}
+
+nav {
+    background-color: #e35b1d;
+    padding:18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 20px;
+    margin: 15px 20px;
+}
+
+.menu a:hover {
+    color: rgb(203, 16, 16);
+    border-bottom: 1px dashed rgb(219, 36, 36);
+    border-top: 1px dashed rgb(202, 37, 37);
+}
+.menu2 {
+    display: flex;
+    align-items: center;
+}
+#menu-icon {
+    font-size: 30px;
+    color: rgb(245, 241, 241);
+    cursor: pointer;
+    display: none;
+    z-index: 1001;
+}
+
+
+section {
+    padding : 60px 15% 50px;
+    /*
+    padding 70px; aplica a los 4 lados
+    padding 70px; aplica 70px arriba y abajo, 15% a los lados
+    */
+}
+
+.hero{
+    width: 100;
+    height: 100vh;
+  /* background: #d8a3d3;*/
+    background: linear-gradient(to left,
+    rgba(186, 224, 235, 0.7),
+    rgba(216, 163, 211, 0.7),
+    rgba(244, 244, 244, 0.7)),url(img/EmiratesStadium.jpg);
+    background-size: cover;
+    text-align: center;
+    background-position: center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.hero-text h1{
+    font-family: 'Changa';
+    font-weight: 'bold';
+    font-size: 5rem;
+}
+
+.hero-text p {
+    font-family: 'Changa';
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+.hero-text h5 {
+    font-family: 'Changa';
+    font-weight: 300;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 15px 40px;
+    background-color:chocolate;
+    color:burlywood;
+    border: 2px solid transparent;
+    font-size: 15px;
+    transition:  .50s ease all;
+}
+
+.btn:hover{
+    background-color: transparent;
+
+    color:chocolate;
+    border: 2px solid chocolate;
+    transform: translateX(10px);
+}
+
+.col-content { 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    align-items: center;
+    text-align: center;
+}
+
+.row-img { 
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    margin: 0 auto;
+    border-radius: 10%;
+    cursor: pointer;
+}
+
+.row-img img {
+    width: 100%;
+    transition: 0.7s ease transform;
+}
+
+.row-img img:hover {
+    transform: scale(1.2);
+}
+
+.col-content h4{
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.col-content h4:hover {
+    color:rgb(255, 255, 255);
+}
+
+.aviso { 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 9rem;
+}
+
+.aviso-img img {
+    width: 100;
+    height: auto;
+    border-radius: 10px;
+
+}
+
+.aviso-text h5{
+    font-size: 22px;
+    font-weight: 600;
+    color:rgb(230, 133, 23);
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.aviso-text h2{
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 6px;
+    margin-bottom: 25px;
+}
+
+.aviso-text p{
+    font-size: 18px;
+    line-height: 30px;
+    color:rgb(8, 56, 177);
+    margin-bottom: 35px;
+}
+
+.aviso-img img:hover {
+    transform: scale(1.2);
+}
+
+.aviso-img img {
+    width: 100%;
+    transition: 0.7s ease transform;
+}
+
+@media (max-width: 960px ){
+#menu-icon {
+display: block;
+ }
+
+.menu {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    background: #000;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 100%;
+    padding: 40px 60px;
+    transition: 0.5s ease all;
+}
+.menu a { 
+    font-size: 2.2rem;
+}
+.menu.open {
+    left: 0;
+}
+section {
+    padding: 45px 5%;
+}
+header.sticky {
+    padding: 7px 5%;
+}
+.aviso {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+
+}
+}
+
+/* ----- Sección de contacto ----- */
+html {
+    scroll-behavior: smooth;
+}
+
+.seccion-contacto {
+    text-align: center;
+}
+
+.seccion-contacto h2 {
+    font-weight: 800;
+    letter-spacing: 6px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+#form-contacto {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+#form-contacto label {
+    font-size: 16px;
+    font-weight: 600;
+    color: chocolate;
+}
+
+#form-contacto input,
+#form-contacto textarea {
+    padding: 12px;
+    border: 2px solid chocolate;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: 0.3s ease all;
+}
+
+#form-contacto input:focus,
+#form-contacto textarea:focus {
+    border-color: rgb(8, 56, 177);
+}
+
+#form-contacto button {
+    cursor: pointer;
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+}
+
+#estado-form {
+    min-height: 22px;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* ----- Botón del menú (ahora es <button>) ----- */
+#menu-icon {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+/* ----- Carrusel Swiper ----- */
+.swiper {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    --swiper-theme-color: chocolate;
+}
+
+.swiper-slide {
+    padding: 0 50px;
+}
+
+.categoria-plantel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+}
+
+.cat-plantel-imagen {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.categoria-plantel-content h3 {
+    font-size: 28px;
+    color: #e35b1d;
+    margin: 0 0 10px;
+}
+
+.categoria-plantel-content p {
+    font-size: 18px;
+    line-height: 30px;
+    margin: 0 0 20px;
+}
+
+.categoria-plantel-link {
+    color: chocolate;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid chocolate;
+    transition: 0.3s ease all;
+}
+
+.categoria-plantel-link:hover {
+    color: rgb(8, 56, 177);
+    border-color: rgb(8, 56, 177);
+}
+
+@media (max-width: 960px) {
+    .swiper-slide { padding: 0 35px; }
+    .categoria-receta { grid-template-columns: 1fr; gap: 1rem; }
+    .cat-receta-imagen { height: 220px; }
+}
