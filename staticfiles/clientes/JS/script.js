@@ -6,10 +6,10 @@ window.addEventListener('scroll', function() {
 });
 
 const imagenes = [
-    'img/laura.jpg',
-    'img/Lolo.jpg',
-    'img/soso.jpg',
-    'img/Henry.png'
+    STATIC_URL + 'img/laura.jpg',
+    STATIC_URL + 'img/Lolo.jpg',
+    STATIC_URL + 'img/soso.jpg',
+    STATIC_URL + 'img/Henry.png'
 ]
 
 const heroSection = document.querySelector('.hero');
